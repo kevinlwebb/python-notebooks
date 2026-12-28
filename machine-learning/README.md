@@ -8,4 +8,4 @@ Personal machine learning study notebooks and experiments in Python.
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](../LICENSE).

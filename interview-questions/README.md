@@ -10,4 +10,4 @@ Personal Python solutions, notes, and complexity analyses for technical intervie
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](../LICENSE).

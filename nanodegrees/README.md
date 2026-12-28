@@ -8,4 +8,4 @@ Personal coursework notebooks, exercises, and applied data science projects from
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](../LICENSE).

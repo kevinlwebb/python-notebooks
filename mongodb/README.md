@@ -14,4 +14,4 @@ Personal examples and **Jupyter Notebooks** demonstrating **PyMongo** CRUD workf
 
 ## License
 
-MIT — see [LICENSE](LICENSE).
+MIT — see [LICENSE](../LICENSE).
